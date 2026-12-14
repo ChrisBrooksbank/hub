@@ -418,5 +418,19 @@
     "language": null,
     "category": "Learning",
     "lastPushed": "2026-06-18T20:27:25Z"
+  },
+  {
+    "id": "chelmsfordwitches",
+    "name": "The Chelmsford Witch Trials",
+    "repo": "ChelmsfordWitches",
+    "url": "https://chrisbrooksbank.github.io/ChelmsfordWitches/",
+    "description": "Hear the stories of women accused of witchcraft in Essex. Step inside a recreated 1566 hearing and explore the trials on a historic map.",
+    "category": "Local (Chelmsford)",
+    "tags": ["history", "Essex", "witchcraft", "audio", "interactive map"],
+    "language": "JavaScript",
+    "isPrivateRepo": false,
+    "lastPushed": "2026-12-14T15:21:27Z",
+    "status": "live",
+    "accent": "#ffd18a"
   }
 ]
