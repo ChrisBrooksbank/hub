@@ -432,5 +432,19 @@
     "lastPushed": "2026-12-14T15:21:27Z",
     "status": "live",
     "accent": "#ffd18a"
+  },
+  {
+    "id": "buddha",
+    "name": "Bodhi — The Life of the Buddha",
+    "repo": "buddha",
+    "url": "https://chrisbrooksbank.github.io/buddha/",
+    "description": "Follow Siddhartha Gautama from the palace gates to his final journey in six illustrated chapters. Pause the narration to explore the Middle Way and the Four Noble Truths.",
+    "category": "Learning",
+    "tags": ["Buddhism", "history", "philosophy", "audio", "illustration"],
+    "language": "JavaScript",
+    "isPrivateRepo": false,
+    "lastPushed": "2026-12-14T18:15:00Z",
+    "status": "live",
+    "accent": "#ffd18a"
   }
 ]
