@@ -446,5 +446,19 @@
     "lastPushed": "2026-12-14T18:15:00Z",
     "status": "live",
     "accent": "#ffd18a"
+  },
+  {
+    "id": "parliament",
+    "name": "Westminster Walkthrough",
+    "repo": "parliament",
+    "url": "https://westminster-parliament-walk.netlify.app/",
+    "description": "Walk through the Commons and Lords, climb to the committee rooms and explore Portcullis House. Step outside onto the Thames terrace or visit Victoria Tower Gardens in this 3D reconstruction.",
+    "category": "Parliament",
+    "tags": ["Westminster", "architecture", "3D", "virtual tour"],
+    "language": "JavaScript",
+    "isPrivateRepo": false,
+    "lastPushed": "2026-12-15T07:16:41Z",
+    "status": "live",
+    "accent": "#eac580"
   }
 ]
