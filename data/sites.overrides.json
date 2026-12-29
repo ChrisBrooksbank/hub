@@ -1,5 +1,19 @@
 [
   {
+    "id": "beaulieu",
+    "name": "Beaulieu Park Station",
+    "url": "https://beaulieu-park-walk.netlify.app/",
+    "description": "Walk through Chelmsford’s Beaulieu Park station in 3D. Follow live train and bus departures, cross the footbridges and ride the lifts under a sky lit by the local sun.",
+    "category": "Local (Chelmsford)",
+    "tags": ["Chelmsford", "rail", "Three.js", "virtual tour"],
+    "language": "JavaScript",
+    "isPrivateRepo": true,
+    "lastPushed": "2026-12-29T11:33:34.265Z",
+    "status": "live",
+    "hidden": false,
+    "accent": "#e85145"
+  },
+  {
     "id": "arcana-veritas",
     "category": "Wellbeing"
   },
