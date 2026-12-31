@@ -1,5 +1,19 @@
 [
   {
+    "id": "cuddlys",
+    "name": "Cuddlys",
+    "repo": "cuddlys",
+    "url": "https://cuddlys.netlify.app/",
+    "description": "Choose a plush friend for a tennis match at Sunny Park, race slot cars or curl on the frozen pond. Play solo or share a screen with a friend.",
+    "category": "Games",
+    "tags": ["tennis", "curling", "racing", "local multiplayer", "Three.js"],
+    "language": "JavaScript",
+    "isPrivateRepo": false,
+    "lastPushed": "2026-12-31T09:11:40Z",
+    "status": "live",
+    "accent": "#13ac91"
+  },
+  {
     "id": "beaulieu",
     "name": "Beaulieu Park Station",
     "url": "https://beaulieu-park-walk.netlify.app/",
